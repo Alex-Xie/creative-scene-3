@@ -1,0 +1,21 @@
+{
+  "manifest_version": 3,
+  "name": "Creative OS · Higgsfield Unlimited Bridge",
+  "version": "1.1.2",
+  "description": "将 Creative OS 生图任务桥接到 Higgsfield 网页 Unlimited 通道，并把结果回填到本地项目。",
+  "permissions": ["debugger"],
+  "host_permissions": [
+    "http://127.0.0.1:4319/*",
+    "https://higgsfield.ai/*"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "content_scripts": [
+    {
+      "matches": ["https://higgsfield.ai/ai/image*"],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}

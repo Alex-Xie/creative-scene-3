@@ -1,0 +1,15 @@
+node_modules/
+dist/
+.next/
+.vinext/
+.wrangler/
+.env*
+!.env.example
+projects/
+data/
+outputs/
+work/
+coverage/
+*.log
+*.pem
+.DS_Store
